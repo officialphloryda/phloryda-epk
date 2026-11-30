@@ -52,6 +52,38 @@
       color: #e5bd62;
     }
 
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  margin-left: 0;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 5%;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+    gap: 10px 16px;
+  }
+
+  nav a {
+    font-size: 11px;
+    margin: 0;
+  }
+}
+
     .hero {
       min-height: 75vh;
       padding: 100px 8%;
